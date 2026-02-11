@@ -1,0 +1,20 @@
+
+#include <stdio.h>
+int main()
+{
+  int a,b,c;
+  scanf("%d",&a);
+  scanf("%d",&b);
+  scanf("%d",&c);
+   int sum = a+b+c;
+   scanf("%d",&sum);
+   if(sum <= 300)
+   printf("Valid triangle");
+   else
+   printf("Not valid triangle");
+  return 0;
+ 
+  
+  
+  
+}
